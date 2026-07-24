@@ -30,7 +30,7 @@ A lightweight command-line text editor written in C++ that supports cursor navig
 ## Compilation
 
 ```bash
-g++ text_editor.cpp -o editor
+g++ editor.cpp -o editor
 ```
 
 ## Run
